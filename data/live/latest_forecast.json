@@ -1,896 +1,896 @@
 {
-  "generated_at_utc": "2026-12-27T17:16:06.626930+00:00",
+  "generated_at_utc": "2026-12-28T21:21:15.001653+00:00",
   "stations": {
     "buford_dam": {
       "station": "buford_dam",
-      "anchor_time_utc": "2026-12-27T17:00:00+00:00",
+      "anchor_time_utc": "2026-12-28T20:30:00+00:00",
       "current_summary": {
-        "water_temp_c": 11.2,
+        "water_temp_c": 11.6,
         "discharge_cfs": 629,
-        "cloud_cover_pct": 93,
-        "precipitation_in": 2.2,
+        "cloud_cover_pct": 6,
+        "precipitation_in": 0.0,
         "conductance_uscm": 86,
-        "dissolved_oxygen_mgl": 6.3
+        "dissolved_oxygen_mgl": 6.4
       },
       "daily_badge": "Good",
       "hourly_timeline": [
         {
-          "timestamp_utc": "2026-12-27T18:00:00+00:00",
-          "condition": "Good",
-          "probabilities": {
-            "Poor": 0.005,
-            "Fair": 0.229,
-            "Good": 0.765
-          }
-        },
-        {
-          "timestamp_utc": "2026-12-27T19:00:00+00:00",
-          "condition": "Good",
-          "probabilities": {
-            "Poor": 0.008,
-            "Fair": 0.349,
-            "Good": 0.643
-          }
-        },
-        {
-          "timestamp_utc": "2026-12-27T20:00:00+00:00",
-          "condition": "Good",
-          "probabilities": {
-            "Poor": 0.01,
-            "Fair": 0.343,
-            "Good": 0.647
-          }
-        },
-        {
-          "timestamp_utc": "2026-12-27T21:00:00+00:00",
-          "condition": "Good",
-          "probabilities": {
-            "Poor": 0.011,
-            "Fair": 0.374,
-            "Good": 0.614
-          }
-        },
-        {
-          "timestamp_utc": "2026-12-27T22:00:00+00:00",
-          "condition": "Good",
-          "probabilities": {
-            "Poor": 0.013,
-            "Fair": 0.351,
-            "Good": 0.636
-          }
-        },
-        {
-          "timestamp_utc": "2026-12-27T23:00:00+00:00",
-          "condition": "Good",
-          "probabilities": {
-            "Poor": 0.014,
-            "Fair": 0.348,
-            "Good": 0.638
-          }
-        },
-        {
-          "timestamp_utc": "2026-12-28T00:00:00+00:00",
-          "condition": "Good",
-          "probabilities": {
-            "Poor": 0.014,
-            "Fair": 0.342,
-            "Good": 0.644
-          }
-        },
-        {
-          "timestamp_utc": "2026-12-28T01:00:00+00:00",
-          "condition": "Good",
-          "probabilities": {
-            "Poor": 0.014,
-            "Fair": 0.332,
-            "Good": 0.654
-          }
-        },
-        {
-          "timestamp_utc": "2026-12-28T02:00:00+00:00",
+          "timestamp_utc": "2026-12-28T21:30:00+00:00",
           "condition": "Good",
           "probabilities": {
             "Poor": 0.012,
-            "Fair": 0.342,
-            "Good": 0.647
-          }
-        },
-        {
-          "timestamp_utc": "2026-12-28T03:00:00+00:00",
-          "condition": "Good",
-          "probabilities": {
-            "Poor": 0.011,
-            "Fair": 0.317,
-            "Good": 0.672
-          }
-        },
-        {
-          "timestamp_utc": "2026-12-28T04:00:00+00:00",
-          "condition": "Good",
-          "probabilities": {
-            "Poor": 0.008,
-            "Fair": 0.232,
-            "Good": 0.761
-          }
-        },
-        {
-          "timestamp_utc": "2026-12-28T05:00:00+00:00",
-          "condition": "Good",
-          "probabilities": {
-            "Poor": 0.006,
-            "Fair": 0.178,
-            "Good": 0.815
-          }
-        },
-        {
-          "timestamp_utc": "2026-12-28T06:00:00+00:00",
-          "condition": "Good",
-          "probabilities": {
-            "Poor": 0.006,
-            "Fair": 0.191,
-            "Good": 0.803
-          }
-        },
-        {
-          "timestamp_utc": "2026-12-28T07:00:00+00:00",
-          "condition": "Good",
-          "probabilities": {
-            "Poor": 0.005,
-            "Fair": 0.221,
-            "Good": 0.773
-          }
-        },
-        {
-          "timestamp_utc": "2026-12-28T08:00:00+00:00",
-          "condition": "Good",
-          "probabilities": {
-            "Poor": 0.007,
-            "Fair": 0.347,
-            "Good": 0.646
-          }
-        },
-        {
-          "timestamp_utc": "2026-12-28T09:00:00+00:00",
-          "condition": "Good",
-          "probabilities": {
-            "Poor": 0.007,
-            "Fair": 0.326,
-            "Good": 0.667
-          }
-        },
-        {
-          "timestamp_utc": "2026-12-28T10:00:00+00:00",
-          "condition": "Good",
-          "probabilities": {
-            "Poor": 0.007,
-            "Fair": 0.34,
-            "Good": 0.653
-          }
-        },
-        {
-          "timestamp_utc": "2026-12-28T11:00:00+00:00",
-          "condition": "Good",
-          "probabilities": {
-            "Poor": 0.006,
-            "Fair": 0.325,
-            "Good": 0.669
-          }
-        },
-        {
-          "timestamp_utc": "2026-12-28T12:00:00+00:00",
-          "condition": "Good",
-          "probabilities": {
-            "Poor": 0.005,
-            "Fair": 0.284,
-            "Good": 0.711
-          }
-        },
-        {
-          "timestamp_utc": "2026-12-28T13:00:00+00:00",
-          "condition": "Good",
-          "probabilities": {
-            "Poor": 0.004,
-            "Fair": 0.228,
-            "Good": 0.768
-          }
-        },
-        {
-          "timestamp_utc": "2026-12-28T14:00:00+00:00",
-          "condition": "Good",
-          "probabilities": {
-            "Poor": 0.004,
-            "Fair": 0.156,
-            "Good": 0.841
-          }
-        },
-        {
-          "timestamp_utc": "2026-12-28T15:00:00+00:00",
-          "condition": "Good",
-          "probabilities": {
-            "Poor": 0.003,
-            "Fair": 0.13,
-            "Good": 0.867
-          }
-        },
-        {
-          "timestamp_utc": "2026-12-28T16:00:00+00:00",
-          "condition": "Good",
-          "probabilities": {
-            "Poor": 0.003,
-            "Fair": 0.128,
-            "Good": 0.869
-          }
-        },
-        {
-          "timestamp_utc": "2026-12-28T17:00:00+00:00",
-          "condition": "Good",
-          "probabilities": {
-            "Poor": 0.004,
-            "Fair": 0.155,
-            "Good": 0.841
-          }
-        },
-        {
-          "timestamp_utc": "2026-12-28T18:00:00+00:00",
-          "condition": "Good",
-          "probabilities": {
-            "Poor": 0.005,
-            "Fair": 0.152,
-            "Good": 0.843
-          }
-        },
-        {
-          "timestamp_utc": "2026-12-28T19:00:00+00:00",
-          "condition": "Good",
-          "probabilities": {
-            "Poor": 0.008,
-            "Fair": 0.205,
-            "Good": 0.787
-          }
-        },
-        {
-          "timestamp_utc": "2026-12-28T20:00:00+00:00",
-          "condition": "Good",
-          "probabilities": {
-            "Poor": 0.01,
-            "Fair": 0.248,
-            "Good": 0.742
-          }
-        },
-        {
-          "timestamp_utc": "2026-12-28T21:00:00+00:00",
-          "condition": "Good",
-          "probabilities": {
-            "Poor": 0.011,
-            "Fair": 0.232,
+            "Fair": 0.231,
             "Good": 0.757
           }
         },
         {
-          "timestamp_utc": "2026-12-28T22:00:00+00:00",
+          "timestamp_utc": "2026-12-28T22:30:00+00:00",
           "condition": "Good",
           "probabilities": {
-            "Poor": 0.011,
-            "Fair": 0.255,
-            "Good": 0.735
+            "Poor": 0.019,
+            "Fair": 0.34,
+            "Good": 0.642
           }
         },
         {
-          "timestamp_utc": "2026-12-28T23:00:00+00:00",
+          "timestamp_utc": "2026-12-28T23:30:00+00:00",
           "condition": "Good",
           "probabilities": {
-            "Poor": 0.011,
-            "Fair": 0.249,
+            "Poor": 0.022,
+            "Fair": 0.322,
+            "Good": 0.655
+          }
+        },
+        {
+          "timestamp_utc": "2026-12-29T00:30:00+00:00",
+          "condition": "Good",
+          "probabilities": {
+            "Poor": 0.026,
+            "Fair": 0.368,
+            "Good": 0.606
+          }
+        },
+        {
+          "timestamp_utc": "2026-12-29T01:30:00+00:00",
+          "condition": "Good",
+          "probabilities": {
+            "Poor": 0.029,
+            "Fair": 0.344,
+            "Good": 0.627
+          }
+        },
+        {
+          "timestamp_utc": "2026-12-29T02:30:00+00:00",
+          "condition": "Good",
+          "probabilities": {
+            "Poor": 0.03,
+            "Fair": 0.351,
+            "Good": 0.62
+          }
+        },
+        {
+          "timestamp_utc": "2026-12-29T03:30:00+00:00",
+          "condition": "Good",
+          "probabilities": {
+            "Poor": 0.029,
+            "Fair": 0.341,
+            "Good": 0.63
+          }
+        },
+        {
+          "timestamp_utc": "2026-12-29T04:30:00+00:00",
+          "condition": "Good",
+          "probabilities": {
+            "Poor": 0.027,
+            "Fair": 0.31,
+            "Good": 0.663
+          }
+        },
+        {
+          "timestamp_utc": "2026-12-29T05:30:00+00:00",
+          "condition": "Good",
+          "probabilities": {
+            "Poor": 0.026,
+            "Fair": 0.317,
+            "Good": 0.657
+          }
+        },
+        {
+          "timestamp_utc": "2026-12-29T06:30:00+00:00",
+          "condition": "Good",
+          "probabilities": {
+            "Poor": 0.025,
+            "Fair": 0.273,
+            "Good": 0.702
+          }
+        },
+        {
+          "timestamp_utc": "2026-12-29T07:30:00+00:00",
+          "condition": "Good",
+          "probabilities": {
+            "Poor": 0.021,
+            "Fair": 0.24,
+            "Good": 0.739
+          }
+        },
+        {
+          "timestamp_utc": "2026-12-29T08:30:00+00:00",
+          "condition": "Good",
+          "probabilities": {
+            "Poor": 0.021,
+            "Fair": 0.223,
+            "Good": 0.756
+          }
+        },
+        {
+          "timestamp_utc": "2026-12-29T09:30:00+00:00",
+          "condition": "Good",
+          "probabilities": {
+            "Poor": 0.02,
+            "Fair": 0.239,
             "Good": 0.74
           }
         },
         {
-          "timestamp_utc": "2026-12-29T00:00:00+00:00",
+          "timestamp_utc": "2026-12-29T10:30:00+00:00",
           "condition": "Good",
           "probabilities": {
-            "Poor": 0.012,
-            "Fair": 0.258,
-            "Good": 0.73
+            "Poor": 0.019,
+            "Fair": 0.272,
+            "Good": 0.709
           }
         },
         {
-          "timestamp_utc": "2026-12-29T01:00:00+00:00",
+          "timestamp_utc": "2026-12-29T11:30:00+00:00",
           "condition": "Good",
           "probabilities": {
-            "Poor": 0.011,
-            "Fair": 0.265,
-            "Good": 0.724
+            "Poor": 0.023,
+            "Fair": 0.42,
+            "Good": 0.557
           }
         },
         {
-          "timestamp_utc": "2026-12-29T02:00:00+00:00",
+          "timestamp_utc": "2026-12-29T12:30:00+00:00",
           "condition": "Good",
           "probabilities": {
-            "Poor": 0.009,
-            "Fair": 0.246,
-            "Good": 0.746
+            "Poor": 0.027,
+            "Fair": 0.413,
+            "Good": 0.559
           }
         },
         {
-          "timestamp_utc": "2026-12-29T03:00:00+00:00",
+          "timestamp_utc": "2026-12-29T13:30:00+00:00",
           "condition": "Good",
           "probabilities": {
-            "Poor": 0.006,
-            "Fair": 0.201,
+            "Poor": 0.028,
+            "Fair": 0.436,
+            "Good": 0.536
+          }
+        },
+        {
+          "timestamp_utc": "2026-12-29T14:30:00+00:00",
+          "condition": "Good",
+          "probabilities": {
+            "Poor": 0.026,
+            "Fair": 0.422,
+            "Good": 0.552
+          }
+        },
+        {
+          "timestamp_utc": "2026-12-29T15:30:00+00:00",
+          "condition": "Good",
+          "probabilities": {
+            "Poor": 0.021,
+            "Fair": 0.372,
+            "Good": 0.607
+          }
+        },
+        {
+          "timestamp_utc": "2026-12-29T16:30:00+00:00",
+          "condition": "Good",
+          "probabilities": {
+            "Poor": 0.016,
+            "Fair": 0.308,
+            "Good": 0.675
+          }
+        },
+        {
+          "timestamp_utc": "2026-12-29T17:30:00+00:00",
+          "condition": "Good",
+          "probabilities": {
+            "Poor": 0.017,
+            "Fair": 0.225,
+            "Good": 0.758
+          }
+        },
+        {
+          "timestamp_utc": "2026-12-29T18:30:00+00:00",
+          "condition": "Good",
+          "probabilities": {
+            "Poor": 0.014,
+            "Fair": 0.176,
+            "Good": 0.81
+          }
+        },
+        {
+          "timestamp_utc": "2026-12-29T19:30:00+00:00",
+          "condition": "Good",
+          "probabilities": {
+            "Poor": 0.016,
+            "Fair": 0.174,
+            "Good": 0.81
+          }
+        },
+        {
+          "timestamp_utc": "2026-12-29T20:30:00+00:00",
+          "condition": "Good",
+          "probabilities": {
+            "Poor": 0.017,
+            "Fair": 0.184,
+            "Good": 0.799
+          }
+        },
+        {
+          "timestamp_utc": "2026-12-29T21:30:00+00:00",
+          "condition": "Good",
+          "probabilities": {
+            "Poor": 0.024,
+            "Fair": 0.184,
             "Good": 0.792
           }
         },
         {
-          "timestamp_utc": "2026-12-29T04:00:00+00:00",
+          "timestamp_utc": "2026-12-29T22:30:00+00:00",
           "condition": "Good",
           "probabilities": {
-            "Poor": 0.006,
-            "Fair": 0.188,
-            "Good": 0.806
+            "Poor": 0.027,
+            "Fair": 0.224,
+            "Good": 0.749
           }
         },
         {
-          "timestamp_utc": "2026-12-29T05:00:00+00:00",
+          "timestamp_utc": "2026-12-29T23:30:00+00:00",
           "condition": "Good",
           "probabilities": {
-            "Poor": 0.005,
-            "Fair": 0.18,
-            "Good": 0.815
+            "Poor": 0.031,
+            "Fair": 0.27,
+            "Good": 0.699
           }
         },
         {
-          "timestamp_utc": "2026-12-29T06:00:00+00:00",
+          "timestamp_utc": "2026-12-30T00:30:00+00:00",
           "condition": "Good",
           "probabilities": {
-            "Poor": 0.005,
-            "Fair": 0.168,
-            "Good": 0.827
+            "Poor": 0.034,
+            "Fair": 0.257,
+            "Good": 0.71
           }
         },
         {
-          "timestamp_utc": "2026-12-29T07:00:00+00:00",
+          "timestamp_utc": "2026-12-30T01:30:00+00:00",
           "condition": "Good",
           "probabilities": {
-            "Poor": 0.006,
-            "Fair": 0.187,
-            "Good": 0.807
+            "Poor": 0.034,
+            "Fair": 0.265,
+            "Good": 0.7
           }
         },
         {
-          "timestamp_utc": "2026-12-29T08:00:00+00:00",
+          "timestamp_utc": "2026-12-30T02:30:00+00:00",
           "condition": "Good",
           "probabilities": {
-            "Poor": 0.01,
-            "Fair": 0.285,
-            "Good": 0.705
+            "Poor": 0.036,
+            "Fair": 0.262,
+            "Good": 0.702
           }
         },
         {
-          "timestamp_utc": "2026-12-29T09:00:00+00:00",
+          "timestamp_utc": "2026-12-30T03:30:00+00:00",
+          "condition": "Good",
+          "probabilities": {
+            "Poor": 0.034,
+            "Fair": 0.245,
+            "Good": 0.721
+          }
+        },
+        {
+          "timestamp_utc": "2026-12-30T04:30:00+00:00",
+          "condition": "Good",
+          "probabilities": {
+            "Poor": 0.032,
+            "Fair": 0.245,
+            "Good": 0.723
+          }
+        },
+        {
+          "timestamp_utc": "2026-12-30T05:30:00+00:00",
+          "condition": "Good",
+          "probabilities": {
+            "Poor": 0.029,
+            "Fair": 0.231,
+            "Good": 0.74
+          }
+        },
+        {
+          "timestamp_utc": "2026-12-30T06:30:00+00:00",
+          "condition": "Good",
+          "probabilities": {
+            "Poor": 0.023,
+            "Fair": 0.182,
+            "Good": 0.794
+          }
+        },
+        {
+          "timestamp_utc": "2026-12-30T07:30:00+00:00",
+          "condition": "Good",
+          "probabilities": {
+            "Poor": 0.021,
+            "Fair": 0.166,
+            "Good": 0.813
+          }
+        },
+        {
+          "timestamp_utc": "2026-12-30T08:30:00+00:00",
+          "condition": "Good",
+          "probabilities": {
+            "Poor": 0.019,
+            "Fair": 0.16,
+            "Good": 0.821
+          }
+        },
+        {
+          "timestamp_utc": "2026-12-30T09:30:00+00:00",
+          "condition": "Good",
+          "probabilities": {
+            "Poor": 0.019,
+            "Fair": 0.158,
+            "Good": 0.823
+          }
+        },
+        {
+          "timestamp_utc": "2026-12-30T10:30:00+00:00",
+          "condition": "Good",
+          "probabilities": {
+            "Poor": 0.022,
+            "Fair": 0.19,
+            "Good": 0.788
+          }
+        },
+        {
+          "timestamp_utc": "2026-12-30T11:30:00+00:00",
+          "condition": "Good",
+          "probabilities": {
+            "Poor": 0.039,
+            "Fair": 0.26,
+            "Good": 0.701
+          }
+        },
+        {
+          "timestamp_utc": "2026-12-30T12:30:00+00:00",
+          "condition": "Good",
+          "probabilities": {
+            "Poor": 0.052,
+            "Fair": 0.296,
+            "Good": 0.652
+          }
+        },
+        {
+          "timestamp_utc": "2026-12-30T13:30:00+00:00",
+          "condition": "Good",
+          "probabilities": {
+            "Poor": 0.052,
+            "Fair": 0.28,
+            "Good": 0.668
+          }
+        },
+        {
+          "timestamp_utc": "2026-12-30T14:30:00+00:00",
+          "condition": "Good",
+          "probabilities": {
+            "Poor": 0.037,
+            "Fair": 0.344,
+            "Good": 0.619
+          }
+        },
+        {
+          "timestamp_utc": "2026-12-30T15:30:00+00:00",
+          "condition": "Good",
+          "probabilities": {
+            "Poor": 0.026,
+            "Fair": 0.295,
+            "Good": 0.679
+          }
+        },
+        {
+          "timestamp_utc": "2026-12-30T16:30:00+00:00",
+          "condition": "Good",
+          "probabilities": {
+            "Poor": 0.022,
+            "Fair": 0.291,
+            "Good": 0.686
+          }
+        },
+        {
+          "timestamp_utc": "2026-12-30T17:30:00+00:00",
+          "condition": "Good",
+          "probabilities": {
+            "Poor": 0.017,
+            "Fair": 0.221,
+            "Good": 0.762
+          }
+        },
+        {
+          "timestamp_utc": "2026-12-30T18:30:00+00:00",
+          "condition": "Good",
+          "probabilities": {
+            "Poor": 0.012,
+            "Fair": 0.125,
+            "Good": 0.864
+          }
+        },
+        {
+          "timestamp_utc": "2026-12-30T19:30:00+00:00",
+          "condition": "Good",
+          "probabilities": {
+            "Poor": 0.011,
+            "Fair": 0.121,
+            "Good": 0.867
+          }
+        },
+        {
+          "timestamp_utc": "2026-12-30T20:30:00+00:00",
           "condition": "Good",
           "probabilities": {
             "Poor": 0.013,
-            "Fair": 0.294,
-            "Good": 0.694
-          }
-        },
-        {
-          "timestamp_utc": "2026-12-29T10:00:00+00:00",
-          "condition": "Good",
-          "probabilities": {
-            "Poor": 0.014,
-            "Fair": 0.289,
-            "Good": 0.697
-          }
-        },
-        {
-          "timestamp_utc": "2026-12-29T11:00:00+00:00",
-          "condition": "Good",
-          "probabilities": {
-            "Poor": 0.009,
-            "Fair": 0.344,
-            "Good": 0.647
-          }
-        },
-        {
-          "timestamp_utc": "2026-12-29T12:00:00+00:00",
-          "condition": "Good",
-          "probabilities": {
-            "Poor": 0.008,
-            "Fair": 0.338,
-            "Good": 0.654
-          }
-        },
-        {
-          "timestamp_utc": "2026-12-29T13:00:00+00:00",
-          "condition": "Good",
-          "probabilities": {
-            "Poor": 0.008,
-            "Fair": 0.355,
-            "Good": 0.638
-          }
-        },
-        {
-          "timestamp_utc": "2026-12-29T14:00:00+00:00",
-          "condition": "Good",
-          "probabilities": {
-            "Poor": 0.006,
-            "Fair": 0.259,
-            "Good": 0.735
-          }
-        },
-        {
-          "timestamp_utc": "2026-12-29T15:00:00+00:00",
-          "condition": "Good",
-          "probabilities": {
-            "Poor": 0.004,
-            "Fair": 0.151,
-            "Good": 0.845
-          }
-        },
-        {
-          "timestamp_utc": "2026-12-29T16:00:00+00:00",
-          "condition": "Good",
-          "probabilities": {
-            "Poor": 0.004,
-            "Fair": 0.145,
+            "Fair": 0.137,
             "Good": 0.851
-          }
-        },
-        {
-          "timestamp_utc": "2026-12-29T17:00:00+00:00",
-          "condition": "Good",
-          "probabilities": {
-            "Poor": 0.004,
-            "Fair": 0.149,
-            "Good": 0.847
           }
         }
       ]
     },
     "medlock_bridge": {
       "station": "medlock_bridge",
-      "anchor_time_utc": "2026-12-27T16:15:00+00:00",
+      "anchor_time_utc": "2026-12-28T20:15:00+00:00",
       "current_summary": {
-        "water_temp_c": 10.3,
-        "discharge_cfs": 1190,
-        "cloud_cover_pct": 100,
-        "precipitation_in": 2.9,
-        "conductance_uscm": 90,
-        "turbidity_fnu": 6.8
+        "water_temp_c": 10.5,
+        "discharge_cfs": 2510,
+        "cloud_cover_pct": 95,
+        "precipitation_in": 0.0,
+        "conductance_uscm": 92,
+        "turbidity_fnu": 9.6
       },
       "daily_badge": "Good",
       "hourly_timeline": [
         {
-          "timestamp_utc": "2026-12-27T17:15:00+00:00",
-          "condition": "Good",
-          "probabilities": {
-            "Poor": 0.0,
-            "Fair": 0.016,
-            "Good": 0.983
-          }
-        },
-        {
-          "timestamp_utc": "2026-12-27T18:15:00+00:00",
-          "condition": "Good",
-          "probabilities": {
-            "Poor": 0.0,
-            "Fair": 0.028,
-            "Good": 0.972
-          }
-        },
-        {
-          "timestamp_utc": "2026-12-27T19:15:00+00:00",
-          "condition": "Good",
-          "probabilities": {
-            "Poor": 0.001,
-            "Fair": 0.06,
-            "Good": 0.94
-          }
-        },
-        {
-          "timestamp_utc": "2026-12-27T20:15:00+00:00",
-          "condition": "Good",
-          "probabilities": {
-            "Poor": 0.001,
-            "Fair": 0.093,
-            "Good": 0.906
-          }
-        },
-        {
-          "timestamp_utc": "2026-12-27T21:15:00+00:00",
-          "condition": "Good",
-          "probabilities": {
-            "Poor": 0.002,
-            "Fair": 0.15,
-            "Good": 0.849
-          }
-        },
-        {
-          "timestamp_utc": "2026-12-27T22:15:00+00:00",
-          "condition": "Good",
-          "probabilities": {
-            "Poor": 0.003,
-            "Fair": 0.294,
-            "Good": 0.703
-          }
-        },
-        {
-          "timestamp_utc": "2026-12-27T23:15:00+00:00",
-          "condition": "Good",
-          "probabilities": {
-            "Poor": 0.003,
-            "Fair": 0.349,
-            "Good": 0.648
-          }
-        },
-        {
-          "timestamp_utc": "2026-12-28T00:15:00+00:00",
-          "condition": "Good",
-          "probabilities": {
-            "Poor": 0.003,
-            "Fair": 0.371,
-            "Good": 0.626
-          }
-        },
-        {
-          "timestamp_utc": "2026-12-28T01:15:00+00:00",
-          "condition": "Good",
-          "probabilities": {
-            "Poor": 0.003,
-            "Fair": 0.403,
-            "Good": 0.594
-          }
-        },
-        {
-          "timestamp_utc": "2026-12-28T02:15:00+00:00",
-          "condition": "Good",
-          "probabilities": {
-            "Poor": 0.003,
-            "Fair": 0.478,
-            "Good": 0.519
-          }
-        },
-        {
-          "timestamp_utc": "2026-12-28T03:15:00+00:00",
-          "condition": "Fair",
-          "probabilities": {
-            "Poor": 0.004,
-            "Fair": 0.525,
-            "Good": 0.471
-          }
-        },
-        {
-          "timestamp_utc": "2026-12-28T04:15:00+00:00",
-          "condition": "Fair",
-          "probabilities": {
-            "Poor": 0.005,
-            "Fair": 0.542,
-            "Good": 0.453
-          }
-        },
-        {
-          "timestamp_utc": "2026-12-28T05:15:00+00:00",
-          "condition": "Fair",
-          "probabilities": {
-            "Poor": 0.005,
-            "Fair": 0.563,
-            "Good": 0.432
-          }
-        },
-        {
-          "timestamp_utc": "2026-12-28T06:15:00+00:00",
-          "condition": "Fair",
-          "probabilities": {
-            "Poor": 0.006,
-            "Fair": 0.563,
-            "Good": 0.431
-          }
-        },
-        {
-          "timestamp_utc": "2026-12-28T07:15:00+00:00",
-          "condition": "Fair",
-          "probabilities": {
-            "Poor": 0.007,
-            "Fair": 0.523,
-            "Good": 0.469
-          }
-        },
-        {
-          "timestamp_utc": "2026-12-28T08:15:00+00:00",
-          "condition": "Good",
-          "probabilities": {
-            "Poor": 0.01,
-            "Fair": 0.474,
-            "Good": 0.516
-          }
-        },
-        {
-          "timestamp_utc": "2026-12-28T09:15:00+00:00",
-          "condition": "Good",
-          "probabilities": {
-            "Poor": 0.01,
-            "Fair": 0.45,
-            "Good": 0.539
-          }
-        },
-        {
-          "timestamp_utc": "2026-12-28T10:15:00+00:00",
-          "condition": "Good",
-          "probabilities": {
-            "Poor": 0.011,
-            "Fair": 0.401,
-            "Good": 0.589
-          }
-        },
-        {
-          "timestamp_utc": "2026-12-28T11:15:00+00:00",
-          "condition": "Good",
-          "probabilities": {
-            "Poor": 0.014,
-            "Fair": 0.387,
-            "Good": 0.599
-          }
-        },
-        {
-          "timestamp_utc": "2026-12-28T12:15:00+00:00",
-          "condition": "Good",
-          "probabilities": {
-            "Poor": 0.068,
-            "Fair": 0.402,
-            "Good": 0.53
-          }
-        },
-        {
-          "timestamp_utc": "2026-12-28T13:15:00+00:00",
-          "condition": "Good",
-          "probabilities": {
-            "Poor": 0.015,
-            "Fair": 0.406,
-            "Good": 0.579
-          }
-        },
-        {
-          "timestamp_utc": "2026-12-28T14:15:00+00:00",
-          "condition": "Good",
-          "probabilities": {
-            "Poor": 0.009,
-            "Fair": 0.402,
-            "Good": 0.589
-          }
-        },
-        {
-          "timestamp_utc": "2026-12-28T15:15:00+00:00",
-          "condition": "Good",
-          "probabilities": {
-            "Poor": 0.009,
-            "Fair": 0.401,
-            "Good": 0.591
-          }
-        },
-        {
-          "timestamp_utc": "2026-12-28T16:15:00+00:00",
-          "condition": "Good",
-          "probabilities": {
-            "Poor": 0.009,
-            "Fair": 0.381,
-            "Good": 0.61
-          }
-        },
-        {
-          "timestamp_utc": "2026-12-28T17:15:00+00:00",
-          "condition": "Good",
-          "probabilities": {
-            "Poor": 0.009,
-            "Fair": 0.4,
-            "Good": 0.591
-          }
-        },
-        {
-          "timestamp_utc": "2026-12-28T18:15:00+00:00",
-          "condition": "Good",
-          "probabilities": {
-            "Poor": 0.01,
-            "Fair": 0.321,
-            "Good": 0.669
-          }
-        },
-        {
-          "timestamp_utc": "2026-12-28T19:15:00+00:00",
-          "condition": "Good",
-          "probabilities": {
-            "Poor": 0.009,
-            "Fair": 0.387,
-            "Good": 0.603
-          }
-        },
-        {
-          "timestamp_utc": "2026-12-28T20:15:00+00:00",
-          "condition": "Good",
-          "probabilities": {
-            "Poor": 0.009,
-            "Fair": 0.403,
-            "Good": 0.588
-          }
-        },
-        {
           "timestamp_utc": "2026-12-28T21:15:00+00:00",
           "condition": "Good",
           "probabilities": {
-            "Poor": 0.009,
-            "Fair": 0.466,
-            "Good": 0.526
+            "Poor": 0.001,
+            "Fair": 0.171,
+            "Good": 0.828
           }
         },
         {
           "timestamp_utc": "2026-12-28T22:15:00+00:00",
-          "condition": "Fair",
+          "condition": "Good",
           "probabilities": {
-            "Poor": 0.009,
-            "Fair": 0.503,
-            "Good": 0.488
+            "Poor": 0.001,
+            "Fair": 0.158,
+            "Good": 0.841
           }
         },
         {
           "timestamp_utc": "2026-12-28T23:15:00+00:00",
           "condition": "Good",
           "probabilities": {
-            "Poor": 0.009,
-            "Fair": 0.483,
-            "Good": 0.508
+            "Poor": 0.002,
+            "Fair": 0.14,
+            "Good": 0.858
           }
         },
         {
           "timestamp_utc": "2026-12-29T00:15:00+00:00",
-          "condition": "Fair",
+          "condition": "Good",
           "probabilities": {
-            "Poor": 0.009,
-            "Fair": 0.506,
-            "Good": 0.485
+            "Poor": 0.002,
+            "Fair": 0.131,
+            "Good": 0.866
           }
         },
         {
           "timestamp_utc": "2026-12-29T01:15:00+00:00",
-          "condition": "Fair",
+          "condition": "Good",
           "probabilities": {
-            "Poor": 0.009,
-            "Fair": 0.55,
-            "Good": 0.442
+            "Poor": 0.003,
+            "Fair": 0.16,
+            "Good": 0.838
           }
         },
         {
           "timestamp_utc": "2026-12-29T02:15:00+00:00",
-          "condition": "Fair",
+          "condition": "Good",
           "probabilities": {
-            "Poor": 0.007,
-            "Fair": 0.615,
-            "Good": 0.378
+            "Poor": 0.003,
+            "Fair": 0.169,
+            "Good": 0.828
           }
         },
         {
           "timestamp_utc": "2026-12-29T03:15:00+00:00",
-          "condition": "Fair",
+          "condition": "Good",
           "probabilities": {
-            "Poor": 0.006,
-            "Fair": 0.665,
-            "Good": 0.328
+            "Poor": 0.003,
+            "Fair": 0.194,
+            "Good": 0.803
           }
         },
         {
           "timestamp_utc": "2026-12-29T04:15:00+00:00",
-          "condition": "Fair",
+          "condition": "Good",
           "probabilities": {
-            "Poor": 0.005,
-            "Fair": 0.726,
-            "Good": 0.269
+            "Poor": 0.003,
+            "Fair": 0.189,
+            "Good": 0.808
           }
         },
         {
           "timestamp_utc": "2026-12-29T05:15:00+00:00",
-          "condition": "Fair",
+          "condition": "Good",
           "probabilities": {
-            "Poor": 0.006,
-            "Fair": 0.685,
-            "Good": 0.309
+            "Poor": 0.004,
+            "Fair": 0.212,
+            "Good": 0.784
           }
         },
         {
           "timestamp_utc": "2026-12-29T06:15:00+00:00",
-          "condition": "Fair",
+          "condition": "Good",
           "probabilities": {
-            "Poor": 0.006,
-            "Fair": 0.689,
-            "Good": 0.305
+            "Poor": 0.004,
+            "Fair": 0.241,
+            "Good": 0.755
           }
         },
         {
           "timestamp_utc": "2026-12-29T07:15:00+00:00",
-          "condition": "Fair",
+          "condition": "Good",
           "probabilities": {
-            "Poor": 0.007,
-            "Fair": 0.658,
-            "Good": 0.334
+            "Poor": 0.006,
+            "Fair": 0.27,
+            "Good": 0.724
           }
         },
         {
           "timestamp_utc": "2026-12-29T08:15:00+00:00",
-          "condition": "Fair",
+          "condition": "Good",
           "probabilities": {
-            "Poor": 0.007,
-            "Fair": 0.703,
-            "Good": 0.289
+            "Poor": 0.008,
+            "Fair": 0.28,
+            "Good": 0.712
           }
         },
         {
           "timestamp_utc": "2026-12-29T09:15:00+00:00",
-          "condition": "Fair",
+          "condition": "Good",
           "probabilities": {
-            "Poor": 0.007,
-            "Fair": 0.717,
-            "Good": 0.276
+            "Poor": 0.008,
+            "Fair": 0.305,
+            "Good": 0.687
           }
         },
         {
           "timestamp_utc": "2026-12-29T10:15:00+00:00",
-          "condition": "Fair",
+          "condition": "Good",
           "probabilities": {
-            "Poor": 0.008,
-            "Fair": 0.674,
-            "Good": 0.318
+            "Poor": 0.009,
+            "Fair": 0.321,
+            "Good": 0.669
           }
         },
         {
           "timestamp_utc": "2026-12-29T11:15:00+00:00",
-          "condition": "Fair",
+          "condition": "Good",
           "probabilities": {
-            "Poor": 0.007,
-            "Fair": 0.681,
-            "Good": 0.311
+            "Poor": 0.011,
+            "Fair": 0.303,
+            "Good": 0.687
           }
         },
         {
           "timestamp_utc": "2026-12-29T12:15:00+00:00",
-          "condition": "Fair",
+          "condition": "Good",
           "probabilities": {
-            "Poor": 0.008,
-            "Fair": 0.673,
-            "Good": 0.319
+            "Poor": 0.013,
+            "Fair": 0.266,
+            "Good": 0.721
           }
         },
         {
           "timestamp_utc": "2026-12-29T13:15:00+00:00",
-          "condition": "Fair",
+          "condition": "Good",
           "probabilities": {
             "Poor": 0.009,
-            "Fair": 0.653,
-            "Good": 0.337
+            "Fair": 0.3,
+            "Good": 0.69
           }
         },
         {
           "timestamp_utc": "2026-12-29T14:15:00+00:00",
-          "condition": "Fair",
+          "condition": "Good",
           "probabilities": {
             "Poor": 0.01,
-            "Fair": 0.645,
-            "Good": 0.344
+            "Fair": 0.28,
+            "Good": 0.711
           }
         },
         {
           "timestamp_utc": "2026-12-29T15:15:00+00:00",
-          "condition": "Fair",
+          "condition": "Good",
           "probabilities": {
-            "Poor": 0.014,
-            "Fair": 0.67,
-            "Good": 0.317
+            "Poor": 0.012,
+            "Fair": 0.27,
+            "Good": 0.718
           }
         },
         {
           "timestamp_utc": "2026-12-29T16:15:00+00:00",
-          "condition": "Fair",
+          "condition": "Good",
+          "probabilities": {
+            "Poor": 0.03,
+            "Fair": 0.248,
+            "Good": 0.722
+          }
+        },
+        {
+          "timestamp_utc": "2026-12-29T17:15:00+00:00",
+          "condition": "Good",
+          "probabilities": {
+            "Poor": 0.011,
+            "Fair": 0.245,
+            "Good": 0.744
+          }
+        },
+        {
+          "timestamp_utc": "2026-12-29T18:15:00+00:00",
+          "condition": "Good",
           "probabilities": {
             "Poor": 0.009,
-            "Fair": 0.707,
-            "Good": 0.283
+            "Fair": 0.238,
+            "Good": 0.753
+          }
+        },
+        {
+          "timestamp_utc": "2026-12-29T19:15:00+00:00",
+          "condition": "Good",
+          "probabilities": {
+            "Poor": 0.009,
+            "Fair": 0.235,
+            "Good": 0.755
+          }
+        },
+        {
+          "timestamp_utc": "2026-12-29T20:15:00+00:00",
+          "condition": "Good",
+          "probabilities": {
+            "Poor": 0.01,
+            "Fair": 0.249,
+            "Good": 0.742
+          }
+        },
+        {
+          "timestamp_utc": "2026-12-29T21:15:00+00:00",
+          "condition": "Good",
+          "probabilities": {
+            "Poor": 0.01,
+            "Fair": 0.232,
+            "Good": 0.758
+          }
+        },
+        {
+          "timestamp_utc": "2026-12-29T22:15:00+00:00",
+          "condition": "Good",
+          "probabilities": {
+            "Poor": 0.009,
+            "Fair": 0.209,
+            "Good": 0.782
+          }
+        },
+        {
+          "timestamp_utc": "2026-12-29T23:15:00+00:00",
+          "condition": "Good",
+          "probabilities": {
+            "Poor": 0.009,
+            "Fair": 0.185,
+            "Good": 0.806
+          }
+        },
+        {
+          "timestamp_utc": "2026-12-30T00:15:00+00:00",
+          "condition": "Good",
+          "probabilities": {
+            "Poor": 0.008,
+            "Fair": 0.156,
+            "Good": 0.836
+          }
+        },
+        {
+          "timestamp_utc": "2026-12-30T01:15:00+00:00",
+          "condition": "Good",
+          "probabilities": {
+            "Poor": 0.008,
+            "Fair": 0.182,
+            "Good": 0.81
+          }
+        },
+        {
+          "timestamp_utc": "2026-12-30T02:15:00+00:00",
+          "condition": "Good",
+          "probabilities": {
+            "Poor": 0.008,
+            "Fair": 0.185,
+            "Good": 0.808
+          }
+        },
+        {
+          "timestamp_utc": "2026-12-30T03:15:00+00:00",
+          "condition": "Good",
+          "probabilities": {
+            "Poor": 0.008,
+            "Fair": 0.169,
+            "Good": 0.823
+          }
+        },
+        {
+          "timestamp_utc": "2026-12-30T04:15:00+00:00",
+          "condition": "Good",
+          "probabilities": {
+            "Poor": 0.008,
+            "Fair": 0.176,
+            "Good": 0.817
+          }
+        },
+        {
+          "timestamp_utc": "2026-12-30T05:15:00+00:00",
+          "condition": "Good",
+          "probabilities": {
+            "Poor": 0.008,
+            "Fair": 0.203,
+            "Good": 0.789
+          }
+        },
+        {
+          "timestamp_utc": "2026-12-30T06:15:00+00:00",
+          "condition": "Good",
+          "probabilities": {
+            "Poor": 0.008,
+            "Fair": 0.228,
+            "Good": 0.765
+          }
+        },
+        {
+          "timestamp_utc": "2026-12-30T07:15:00+00:00",
+          "condition": "Good",
+          "probabilities": {
+            "Poor": 0.007,
+            "Fair": 0.259,
+            "Good": 0.734
+          }
+        },
+        {
+          "timestamp_utc": "2026-12-30T08:15:00+00:00",
+          "condition": "Good",
+          "probabilities": {
+            "Poor": 0.008,
+            "Fair": 0.295,
+            "Good": 0.698
+          }
+        },
+        {
+          "timestamp_utc": "2026-12-30T09:15:00+00:00",
+          "condition": "Good",
+          "probabilities": {
+            "Poor": 0.008,
+            "Fair": 0.297,
+            "Good": 0.695
+          }
+        },
+        {
+          "timestamp_utc": "2026-12-30T10:15:00+00:00",
+          "condition": "Good",
+          "probabilities": {
+            "Poor": 0.008,
+            "Fair": 0.299,
+            "Good": 0.693
+          }
+        },
+        {
+          "timestamp_utc": "2026-12-30T11:15:00+00:00",
+          "condition": "Good",
+          "probabilities": {
+            "Poor": 0.008,
+            "Fair": 0.307,
+            "Good": 0.684
+          }
+        },
+        {
+          "timestamp_utc": "2026-12-30T12:15:00+00:00",
+          "condition": "Fair",
+          "probabilities": {
+            "Poor": 0.007,
+            "Fair": 0.502,
+            "Good": 0.491
+          }
+        },
+        {
+          "timestamp_utc": "2026-12-30T13:15:00+00:00",
+          "condition": "Fair",
+          "probabilities": {
+            "Poor": 0.007,
+            "Fair": 0.512,
+            "Good": 0.481
+          }
+        },
+        {
+          "timestamp_utc": "2026-12-30T14:15:00+00:00",
+          "condition": "Good",
+          "probabilities": {
+            "Poor": 0.008,
+            "Fair": 0.442,
+            "Good": 0.55
+          }
+        },
+        {
+          "timestamp_utc": "2026-12-30T15:15:00+00:00",
+          "condition": "Good",
+          "probabilities": {
+            "Poor": 0.008,
+            "Fair": 0.434,
+            "Good": 0.558
+          }
+        },
+        {
+          "timestamp_utc": "2026-12-30T16:15:00+00:00",
+          "condition": "Good",
+          "probabilities": {
+            "Poor": 0.01,
+            "Fair": 0.427,
+            "Good": 0.563
+          }
+        },
+        {
+          "timestamp_utc": "2026-12-30T17:15:00+00:00",
+          "condition": "Good",
+          "probabilities": {
+            "Poor": 0.012,
+            "Fair": 0.454,
+            "Good": 0.534
+          }
+        },
+        {
+          "timestamp_utc": "2026-12-30T18:15:00+00:00",
+          "condition": "Good",
+          "probabilities": {
+            "Poor": 0.013,
+            "Fair": 0.481,
+            "Good": 0.506
+          }
+        },
+        {
+          "timestamp_utc": "2026-12-30T19:15:00+00:00",
+          "condition": "Fair",
+          "probabilities": {
+            "Poor": 0.021,
+            "Fair": 0.52,
+            "Good": 0.459
+          }
+        },
+        {
+          "timestamp_utc": "2026-12-30T20:15:00+00:00",
+          "condition": "Fair",
+          "probabilities": {
+            "Poor": 0.015,
+            "Fair": 0.585,
+            "Good": 0.4
           }
         }
       ]
